@@ -1,10 +1,10 @@
 # sieve-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Rule-based mail filtering engine: conditions, actions, bounded regex evaluation. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [sieve-kit](https://docs.rs/sieve-kit): v?, 
+- [sieve-kit](https://docs.rs/sieve-kit): v0.2.2, Rule-based mail filtering engine: conditions, actions, bounded regex evaluation
 
 ## Docs
 

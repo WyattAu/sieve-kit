@@ -10,4 +10,4 @@ jobs:
     uses: wyatt_admin/engineering-standards/.forgejo/workflows/rust-kit.yml@kit-fj-v1
     with:
       tier: c
-      runs-on: kit-rust
+      runs-on: kit-rust # kit-fj-v1 adopt

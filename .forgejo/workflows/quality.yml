@@ -12,3 +12,4 @@ jobs:
       tier: c
       runs-on: kit-rust # kit-fj-v1 adopt r2
 # pilot on forgejo 17 1519
+# kit 0047bdf 0015

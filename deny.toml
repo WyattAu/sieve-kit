@@ -16,7 +16,6 @@ ignore = [
     # proc-macro-error2 unmaintained (not a vulnerability). Dev-only: via
     # iai-callgrind-macros <- iai-callgrind. No safe upgrade available.
     # TODO: drop when iai-callgrind migrates to a maintained diagnostics crate.
-    "RUSTSEC-2026-0173",
 ]
 
 [licenses]

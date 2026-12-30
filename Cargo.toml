@@ -1,6 +1,6 @@
 [package]
 name = "sieve-kit"
-version = "0.2.2"
+version = "0.3.0"
 edition = "2021"
 rust-version = "1.85"
 license = "MIT OR Apache-2.0"
@@ -15,6 +15,7 @@ exclude = ["/target"]
 regex = "1"
 serde = { version = "1", features = ["derive"] }
 thiserror = "2"
+units-kit = "0.2"
 
 [dev-dependencies]
 criterion = { version = "0.5" }

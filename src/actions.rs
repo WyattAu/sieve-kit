@@ -4,6 +4,7 @@
 
 use crate::eval::{RegexCache, evaluate_rule};
 use crate::types::{Action, FilterRule, Filterable, Flag};
+use units::time;
 
 /// The result of evaluating a rule: which message and what actions to apply.
 #[derive(Clone, Debug)]
@@ -195,7 +196,8 @@ impl VacationTracker {
             return false;
         };
         entries.get(sender).is_some_and(|recorded| {
-            recorded.elapsed() < std::time::Duration::from_secs(u64::from(days) * 86_400)
+            recorded.elapsed()
+                < std::time::Duration::from_secs(u64::from(days) * time::SECS_PER_DAY)
         })
     }
 
@@ -454,11 +456,14 @@ mod tests {
         assert!(!tracker.seen_before("other@b.c", 7));
         // Period boundary: 7 days exactly is due again, 6 days is not.
         let now = std::time::Instant::now();
-        tracker.record_at("old@b.c", now - std::time::Duration::from_secs(7 * 86_400));
+        tracker.record_at(
+            "old@b.c",
+            now - std::time::Duration::from_secs(7 * time::SECS_PER_DAY),
+        );
         assert!(!tracker.seen_before("old@b.c", 7));
         tracker.record_at(
             "recent@b.c",
-            now - std::time::Duration::from_secs(6 * 86_400),
+            now - std::time::Duration::from_secs(6 * time::SECS_PER_DAY),
         );
         assert!(tracker.seen_before("recent@b.c", 7));
     }

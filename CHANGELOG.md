@@ -3,6 +3,14 @@
 All notable changes to this project are documented here. Format: [Keep a
 Changelog](https://keepachangelog.com/); versions follow [semver](https://semver.org).
 
+## [0.3.0] - 2026-12-30
+
+### Changed
+
+- Internal: day literals (`86_400`) in the vacation period math migrated
+  to `units::time::SECS_PER_DAY` (`units-kit` 0.2). No API or behaviour
+  change.
+
 ## [0.2.1] - 2026-09-12
 
 ### Added

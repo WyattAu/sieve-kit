@@ -728,7 +728,7 @@ dependencies = [
 
 [[package]]
 name = "sieve-kit"
-version = "0.2.2"
+version = "0.3.0"
 dependencies = [
  "criterion",
  "iai-callgrind",
@@ -737,6 +737,7 @@ dependencies = [
  "serde",
  "serde_json",
  "thiserror",
+ "units-kit",
 ]
 
 [[package]]
@@ -821,6 +822,12 @@ name = "unicode-ident"
 version = "1.0.24"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
+
+[[package]]
+name = "units-kit"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "1fd09977bf8681f7d31791eb30f836dcbaf962f976dcedbe735f6d298dfe728d"
 
 [[package]]
 name = "wait-timeout"
